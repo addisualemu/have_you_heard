@@ -26,15 +26,21 @@ window.Endings = (() => {
       return el("div", { class: "paper" }, paras(el, d.body));
     },
 
+    // Fill "story": { "text": ["..."], "by": "Name, city" } in the language file
+    // to replace the placeholder with a real testimony.
     story(el, t, d) {
+      const s = d.story;
       return el("div", {},
-        needed(el, "🗣️", t("ui.storyNeeded", { fact: d.storyNeeded || "" })),
+        s && s.text
+          ? el("div", { class: "paper story-card" }, el("span", { class: "story-mark", "aria-hidden": "true" }, "“"), paras(el, s.text),
+              s.by ? el("p", { class: "letter-sign" }, "— " + s.by) : null)
+          : needed(el, "🗣️", t("ui.storyNeeded", { fact: d.storyNeeded || "" })),
         d.body ? el("div", { class: "paper" }, paras(el, d.body)) : null);
     },
 
     video(el, t, d, meta) {
       const box = el("div", { class: "video-box" });
-      const id = meta.youtubeId || d.youtubeId;
+      const id = d.youtubeId || meta.youtubeId; // a language can use its own video
       if (id) {
         const safe = encodeURIComponent(id);
         box.append(
