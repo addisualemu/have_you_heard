@@ -1,0 +1,83 @@
+{
+  "start": "start",
+  "nodes": {
+    "start":     { "options": [ { "id": "yes", "emoji": "🙋", "next": "yes" },
+                                { "id": "no",  "emoji": "🤷", "next": "no" } ] },
+
+    "yes":       { "options": [ { "id": "follow",    "emoji": "✝️", "next": "believer" },
+                                { "id": "used",      "emoji": "💔", "next": "ex" },
+                                { "id": "notreally", "emoji": "🙅", "next": "who" } ] },
+
+    "believer":  { "options": [ { "id": "far",    "emoji": "🌫️", "end": "far-from-god" },
+                                { "id": "deeper", "emoji": "🌱", "end": "grow-deeper" },
+                                { "id": "hard",   "emoji": "⛈️", "end": "hard-times" } ] },
+
+    "ex":        { "options": [ { "id": "church", "emoji": "⛪", "end": "church-hurt" },
+                                { "id": "silent", "emoji": "🔇", "end": "god-silent" },
+                                { "id": "doubts", "emoji": "🧠", "end": "honest-doubt" } ] },
+
+    "who":       { "options": [ { "id": "teacher", "emoji": "📜", "next": "teacher" },
+                                { "id": "myth",    "emoji": "🙄", "next": "myth" },
+                                { "id": "prophet", "emoji": "🕌", "next": "prophet" },
+                                { "id": "guide",   "emoji": "✨", "next": "guide" },
+                                { "id": "unsure",  "emoji": "🤔", "next": "unsure" } ] },
+
+    "teacher":   { "options": [ { "id": "rise", "emoji": "🪨", "end": "resurrection" },
+                                { "id": "same", "emoji": "🧭", "end": "unique" },
+                                { "id": "need", "emoji": "🤨", "end": "why-need" } ] },
+
+    "myth":      { "options": [ { "id": "science",    "emoji": "🔬", "end": "science" },
+                                { "id": "wars",       "emoji": "⚔️", "end": "wars" },
+                                { "id": "hypocrites", "emoji": "🎭", "end": "hypocrisy" } ] },
+
+    "prophet":   { "options": [ { "id": "earn",   "emoji": "⚖️", "end": "grace-vs-earning" },
+                                { "id": "notgod", "emoji": "👑", "end": "jesus-claims" } ] },
+
+    "guide":     { "options": [ { "id": "divinity", "emoji": "🧘", "end": "savior-vs-guide" },
+                                { "id": "paths",    "emoji": "🛤️", "end": "one-way" } ] },
+
+    "unsure":    { "options": [ { "id": "suffering", "emoji": "💧", "end": "suffering" },
+                                { "id": "bible",     "emoji": "📖", "end": "bible-trust" },
+                                { "id": "death",     "emoji": "🕯️", "end": "after-death" } ] },
+
+    "no":        { "options": [ { "id": "never",   "emoji": "🤷", "next": "never" },
+                                { "id": "culture", "emoji": "🎬", "next": "culture" },
+                                { "id": "church",  "emoji": "⛪", "next": "nochurch" } ] },
+
+    "never":     { "options": [ { "id": "who",    "emoji": "👤", "end": "jesus-60" },
+                                { "id": "matter", "emoji": "❤️", "end": "gods-love" } ] },
+
+    "culture":   { "options": [ { "id": "real",  "emoji": "🏛️", "end": "historical-jesus" },
+                                { "id": "teach", "emoji": "💬", "end": "jesus-words" } ] },
+
+    "nochurch":  { "options": [ { "id": "hurt",  "emoji": "🩹", "end": "church-hurt" },
+                                { "id": "rules", "emoji": "📋", "end": "grace-not-rules" } ] }
+  },
+
+  "endings": {
+    "far-from-god":     { "type": "letter" },
+    "grow-deeper":      { "type": "cards" },
+    "hard-times":       { "type": "reflection" },
+    "church-hurt":      { "type": "story", "cta": "talk-first" },
+    "god-silent":       { "type": "letter", "cta": "talk-first" },
+    "honest-doubt":     { "type": "read", "cta": "talk-first" },
+    "resurrection":     { "type": "timeline" },
+    "unique":           { "type": "compare" },
+    "why-need":         { "type": "video", "youtubeId": "" },
+    "science":          { "type": "video", "youtubeId": "" },
+    "wars":             { "type": "mythfact" },
+    "hypocrisy":        { "type": "story" },
+    "grace-vs-earning": { "type": "compare" },
+    "jesus-claims":     { "type": "cards" },
+    "savior-vs-guide":  { "type": "compare" },
+    "one-way":          { "type": "read" },
+    "suffering":        { "type": "story", "cta": "talk-first" },
+    "bible-trust":      { "type": "mythfact" },
+    "after-death":      { "type": "reflection" },
+    "jesus-60":         { "type": "video", "youtubeId": "" },
+    "gods-love":        { "type": "letter" },
+    "historical-jesus": { "type": "mythfact" },
+    "jesus-words":      { "type": "cards" },
+    "grace-not-rules":  { "type": "compare" }
+  }
+}

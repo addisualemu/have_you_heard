@@ -1,0 +1,7 @@
+{
+  "default": "en",
+  "languages": [
+    { "code": "en", "name": "English", "dir": "ltr" },
+    { "code": "am", "name": "አማርኛ",   "dir": "ltr" }
+  ]
+}

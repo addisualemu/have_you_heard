@@ -1,0 +1,165 @@
+{
+  "ui": {
+    "appTitle": "Have You Heard?",
+    "language": "Language",
+    "tagline": "3 quick taps · 1 honest answer · 60 seconds",
+    "hintFirst": "👆 Just tap one. There's no wrong answer.",
+    "hint": "Pick the one closest to you",
+    "idleNudges": [
+      "No wrong answers 🙂",
+      "Go on, it only takes a minute",
+      "Be honest. Nobody is watching 😉",
+      "Your answer leads somewhere different"
+    ],
+    "trust": "🔒 Anonymous · No sign-up · Nothing is saved",
+    "floaters": [
+      "Did He really rise from the dead?",
+      "Why is there so much suffering?",
+      "Can I trust the Bible?",
+      "What happens when I die?",
+      "Was Jesus even real?",
+      "Isn't every religion the same?",
+      "Can I be forgiven?",
+      "Why does God feel silent?",
+      "Does science disprove God?",
+      "Who was Jesus, really?"
+    ],
+    "back": "Back",
+    "progress": "Step {n} of {total}",
+    "kicker": {
+      "default": "Your answer",
+      "letter": "A letter for you",
+      "read": "Let's think it through",
+      "story": "A real story",
+      "video": "Watch",
+      "cards": "Swipe through",
+      "timeline": "What happened",
+      "mythfact": "Myth or fact?",
+      "compare": "Side by side",
+      "reflection": "Take a breath"
+    },
+    "storyNeeded": "Real story that shows {fact} needed here",
+    "videoNeeded": "Video needed here: {what}",
+    "playVideo": "Play video",
+    "cardN": "{n} of {total}",
+    "swipeHint": "Swipe →",
+    "prev": "Previous",
+    "next": "Next",
+    "myth": "Myth",
+    "fact": "Fact",
+    "tapToFlip": "Tap to see the facts →",
+    "flipScore": "{n} of {total} revealed",
+    "flipDone": "All revealed. Surprised? 🤔",
+    "continue": "Continue",
+    "prayWithMe": "Pray with me?",
+    "prayerLabel": "A simple prayer",
+    "verseLabel": "Something to hold on to",
+    "talk": "Talk to a real person",
+    "talkSub": "No pressure. Just a friendly conversation.",
+    "talkWith": "Call {name}. No pressure.",
+    "another": "Explore another question",
+    "anotherSub": "Start again with a different answer",
+    "share": "Send this to a friend",
+    "shareSub": "Curious what they'd answer?",
+    "shareText": "3 quick questions about Jesus. Where does your answer lead?",
+    "copied": "Link copied!"
+  },
+
+  "nodes": {
+    "start": {
+      "question": "Have you heard about Jesus Christ?",
+      "options": { "yes": "Yes, I have", "no": "No, not really" }
+    },
+    "yes": {
+      "question": "Nice! Do you follow Him?",
+      "options": { "follow": "Yes, I do", "used": "I used to…", "notreally": "Not really" }
+    },
+    "believer": {
+      "question": "Love that. Where are you right now?",
+      "options": {
+        "far": "I believe, but I feel far from Him",
+        "deeper": "I want to grow deeper",
+        "hard": "I'm going through something hard"
+      }
+    },
+    "ex": {
+      "question": "Thanks for being honest. What was the turning point?",
+      "sub": "No judgment here. Really.",
+      "options": {
+        "church": "The church: politics, hypocrisy or hurt",
+        "silent": "God felt silent when I needed Him",
+        "doubts": "I couldn't ignore my doubts"
+      }
+    },
+    "who": {
+      "question": "Fair enough. So who is He to you?",
+      "options": {
+        "teacher": "A good man, a great teacher",
+        "myth": "Honestly? A myth",
+        "prophet": "A prophet in my own faith",
+        "guide": "A spiritual guide, like Buddha",
+        "unsure": "Honestly, I'm not sure"
+      }
+    },
+    "teacher": {
+      "question": "What keeps you from going further?",
+      "options": {
+        "rise": "Did He really rise from the dead?",
+        "same": "Isn't every religion the same?",
+        "need": "I don't see why I'd need Him"
+      }
+    },
+    "myth": {
+      "question": "Respect for the honesty. What shaped that view?",
+      "options": {
+        "science": "Science has disproved religion",
+        "wars": "All the wars caused by religion",
+        "hypocrites": "Christians are hypocrites"
+      }
+    },
+    "prophet": {
+      "question": "What's the biggest difference you see?",
+      "options": {
+        "earn": "We have to earn our way to God",
+        "notgod": "Jesus was a prophet, not God"
+      }
+    },
+    "guide": {
+      "question": "How does He fit into your spiritual journey?",
+      "options": {
+        "divinity": "He shows us our own inner divinity",
+        "paths": "All paths lead to the same place"
+      }
+    },
+    "unsure": {
+      "question": "That's a good place to start. What's your biggest question?",
+      "options": {
+        "suffering": "Why is there so much suffering?",
+        "bible": "Can I trust the Bible?",
+        "death": "What happens when I die?"
+      }
+    },
+    "no": {
+      "question": "That's okay! Which sounds most like you?",
+      "options": {
+        "never": "I've never really heard of Him",
+        "culture": "Just from movies, Christmas, culture",
+        "church": "Only church and religion stuff"
+      }
+    },
+    "never": {
+      "question": "Cool, a fresh start! What would you like to know first?",
+      "options": { "who": "Who was He?", "matter": "Why would He matter to me?" }
+    },
+    "culture": {
+      "question": "What are you most curious about?",
+      "options": { "real": "Was He even a real person?", "teach": "What did He actually teach?" }
+    },
+    "nochurch": {
+      "question": "What's turned you off?",
+      "options": { "hurt": "Church people hurt me", "rules": "It seems like too many rules" }
+    }
+  },
+
+  "endings": {}
+}
