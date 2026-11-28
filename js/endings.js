@@ -191,7 +191,7 @@ window.Endings = (() => {
     }, el("span", { class: "ico", "aria-hidden": "true" }, "📤"), el("span", {}, t("ui.share"), el("small", {}, t("ui.shareSub"))));
 
     return el("div", { class: "e-footer" }, verse, el("div", { class: "actions" }, talk, another, share),
-      verse ? el("p", { class: "source-note" }, t("ui.verseSource")) : null);
+      verse && t("ui.verseSource") ? el("p", { class: "source-note" }, t("ui.verseSource")) : null);
   }
 
   function toast(el, msg) {
