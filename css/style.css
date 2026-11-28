@@ -17,10 +17,11 @@
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; min-height: 100%; }
+html { background: var(--bg1); }
 body {
   font-family: var(--font);
   color: var(--ink);
-  background: linear-gradient(160deg, var(--bg1) 0%, #24183f 45%, var(--bg2) 100%) fixed;
+  background: transparent;
   min-height: 100vh;
   min-height: 100dvh;
   -webkit-font-smoothing: antialiased;
@@ -31,7 +32,8 @@ button { font: inherit; color: inherit; }
 .error { padding: 2rem; text-align: center; }
 
 /* ============ animated background ============ */
-#bg { position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
+#bg { position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none;
+  background: linear-gradient(160deg, var(--bg1) 0%, #24183f 45%, var(--bg2) 100%); }
 .orb {
   position: absolute; border-radius: 50%; filter: blur(60px); opacity: 0.55;
   animation: drift 18s ease-in-out infinite alternate;
@@ -203,7 +205,7 @@ main { position: relative; z-index: 2; }
   padding: 1.5rem 1.35rem; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
   font-size: 1.07rem; line-height: 1.7;
 }
-.paper p { margin: 0 0 1em; }
+.paper p, .card p { margin: 0 0 1em; white-space: pre-line; }
 .paper p:last-child { margin-bottom: 0; }
 .paper h3 { margin: 1.4em 0 0.4em; font-size: 1.15rem; }
 .paper h3:first-child { margin-top: 0; }
@@ -213,7 +215,6 @@ main { position: relative; z-index: 2; }
   font-family: var(--serif); font-size: 1.13rem;
   background: linear-gradient(#fffaf1, #fdf3e1);
   border-top: 6px solid var(--gold);
-  transform: rotate(-0.6deg);
 }
 .letter-sign { font-style: italic; text-align: end; margin-top: 1.2em !important; }
 
@@ -289,7 +290,7 @@ main { position: relative; z-index: 2; }
 .col.right { background: var(--paper); color: var(--paper-ink); box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3); }
 .col.right h3 { color: #a56b0a; }
 .col.right li::before { content: "✦"; color: #c98a14; }
-.col li { opacity: 0; animation: rise 0.45s calc(0.4s + var(--k) * 0.12s) both; }
+.col li { animation: rise 0.45s calc(0.4s + var(--k) * 0.12s) both; }
 .compare-after { margin-top: 1.2rem; }
 
 /* reflection */
@@ -359,3 +360,7 @@ main { position: relative; z-index: 2; }
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-delay: 0ms !important; transition-duration: 0.01ms !important; }
   .tl-item { opacity: 1; transform: none; }
 }
+
+.source-note { text-align: center; font-size: 0.75rem; color: rgba(255, 255, 255, 0.4); margin: 1.4rem 0 0; }
+.type-reflection:not(.done) .e-footer { display: none; }
+.type-reflection.done .e-footer { animation: rise 0.6s both; }

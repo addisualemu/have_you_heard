@@ -62,17 +62,24 @@
     "share": "Send this to a friend",
     "shareSub": "Curious what they'd answer?",
     "shareText": "3 quick questions about Jesus. Where does your answer lead?",
-    "copied": "Link copied!"
+    "copied": "Link copied!",
+    "verseSource": "Bible quotations: World English Bible (public domain)."
   },
-
   "nodes": {
     "start": {
       "question": "Have you heard about Jesus Christ?",
-      "options": { "yes": "Yes, I have", "no": "No, not really" }
+      "options": {
+        "yes": "Yes, I have",
+        "no": "No, not really"
+      }
     },
     "yes": {
       "question": "Nice! Do you follow Him?",
-      "options": { "follow": "Yes, I do", "used": "I used to…", "notreally": "Not really" }
+      "options": {
+        "follow": "Yes, I do",
+        "used": "I used to…",
+        "notreally": "Not really"
+      }
     },
     "believer": {
       "question": "Love that. Where are you right now?",
@@ -149,17 +156,653 @@
     },
     "never": {
       "question": "Cool, a fresh start! What would you like to know first?",
-      "options": { "who": "Who was He?", "matter": "Why would He matter to me?" }
+      "options": {
+        "who": "Who was He?",
+        "matter": "Why would He matter to me?"
+      }
     },
     "culture": {
       "question": "What are you most curious about?",
-      "options": { "real": "Was He even a real person?", "teach": "What did He actually teach?" }
+      "options": {
+        "real": "Was He even a real person?",
+        "teach": "What did He actually teach?"
+      }
     },
     "nochurch": {
       "question": "What's turned you off?",
-      "options": { "hurt": "Church people hurt me", "rules": "It seems like too many rules" }
+      "options": {
+        "hurt": "Church people hurt me",
+        "rules": "It seems like too many rules"
+      }
     }
   },
-
-  "endings": {}
+  "endings": {
+    "far-from-god": {
+      "title": "You're not too far.",
+      "intro": "Jesus told a story about someone exactly where you are. Read it like it was written to you, because it was.",
+      "body": [
+        "Dear friend,",
+        "Jesus once told a story about a son who walked away from his father. He took everything, wasted it, and ended up feeding pigs, hungry and ashamed. He practised a speech on the way home: \"I'm no longer worthy to be called your son.\"",
+        "But he never got to finish it. While he was still far off, the father saw him and ran. In that culture, dignified old men didn't run. This one did. He hugged him, kissed him, and threw a party.",
+        "That's the point of the story: the distance you feel is real, but it's not the end. God isn't waiting with crossed arms. He's watching the road.",
+        "You don't need a perfect speech. You don't need to clean yourself up first. Just turn around. Even a whispered \"I want to come back\" is enough."
+      ],
+      "signoff": "With love, from someone who's been far too",
+      "verse": {
+        "text": "But while he was still far off, his father saw him, and was moved with compassion, and ran, fell on his neck, and kissed him.",
+        "ref": "Luke 15:20"
+      }
+    },
+    "grow-deeper": {
+      "title": "A 7-day challenge to grow deeper",
+      "intro": "Growth doesn't come from trying harder. It comes from staying close. Try one small step a day this week.",
+      "cards": [
+        {
+          "label": "Day 1",
+          "title": "Meet Him again",
+          "text": "Read John chapter 1. Read slowly, like you're meeting Jesus for the first time. Underline one line that stands out.",
+          "ref": "≈ 10 minutes"
+        },
+        {
+          "label": "Day 2",
+          "title": "Talk, don't recite",
+          "text": "Spend 5 minutes talking to God like a friend: what you're grateful for, what worries you, what you need. No fancy words needed.",
+          "ref": "≈ 5 minutes"
+        },
+        {
+          "label": "Day 3",
+          "title": "Hear His biggest sermon",
+          "text": "Read Matthew 5–7, the Sermon on the Mount. Ask: what is one thing Jesus is asking me to do differently?",
+          "ref": "≈ 20 minutes"
+        },
+        {
+          "label": "Day 4",
+          "title": "Hide one verse in your heart",
+          "text": "Choose one verse from this week and memorize it. Write it on your phone's lock screen.",
+          "ref": "Psalm 119:11"
+        },
+        {
+          "label": "Day 5",
+          "title": "Don't grow alone",
+          "text": "Find a church or a small group and plan to go this week. Faith grows best with other people around you.",
+          "ref": "Hebrews 10:24–25"
+        },
+        {
+          "label": "Day 6",
+          "title": "Tell your story",
+          "text": "Tell one person something God has done in your life. It strengthens their faith, and yours.",
+          "ref": "Mark 5:19"
+        },
+        {
+          "label": "Day 7",
+          "title": "Serve in secret",
+          "text": "Do something kind for someone without telling anyone. Notice how close God feels when you act like Jesus.",
+          "ref": "Matthew 6:3–4"
+        }
+      ],
+      "verse": {
+        "text": "I am the vine. You are the branches. He who remains in me and I in him bears much fruit, for apart from me you can do nothing.",
+        "ref": "John 15:5"
+      }
+    },
+    "hard-times": {
+      "title": "You don't have to carry this alone.",
+      "lines": [
+        "You don't have to be strong right now.",
+        "Breathe in slowly… and let it out.",
+        "Whatever you're carrying today, Jesus said: \"Come to me.\" Not \"fix yourself first.\" Just come.",
+        "When His friend Lazarus died, Jesus wept. He doesn't watch pain from far away. He steps into it.",
+        "You may not understand why this is happening. That's okay. You can bring Him your questions too.",
+        "You are not forgotten. You are not alone in this."
+      ],
+      "prayer": [
+        "Jesus, I'm tired.",
+        "I don't understand everything that's happening,",
+        "but I'm bringing it all to You.",
+        "Carry what I can't carry. Give me rest. Amen."
+      ],
+      "verse": {
+        "text": "Come to me, all you who labor and are heavily burdened, and I will give you rest.",
+        "ref": "Matthew 11:28"
+      }
+    },
+    "church-hurt": {
+      "title": "What they did wasn't Jesus.",
+      "storyNeeded": "someone deeply hurt by a church who later found that Jesus was different from the people who hurt them",
+      "talkLabel": "Talk to someone who gets it",
+      "body": [
+        "First, if people in a church hurt you, we're sorry. That should never have happened, and it's not something you need to \"just get over.\"",
+        "It might surprise you, but Jesus was hardest on religious people. Not on sinners, not on outsiders, but on religious leaders who used God to control, shame and exclude people. Read Matthew 23 and you'll hear His anger at exactly what you went through.",
+        "Meanwhile, He was gentle with the wounded. He ate with outcasts, touched the untouchable, and protected people others wanted to throw away.",
+        "The people who hurt you were wrong. But they don't get the final word on who Jesus is. You're allowed to meet Him for yourself, apart from them."
+      ],
+      "verse": {
+        "text": "He won't break a bruised reed. He won't quench a smoking flax.",
+        "ref": "Matthew 12:20"
+      }
+    },
+    "god-silent": {
+      "title": "When heaven felt quiet",
+      "intro": "If you prayed and heard nothing, you're in good company, including Jesus.",
+      "talkLabel": "Talk to someone who gets it",
+      "body": [
+        "Dear friend,",
+        "You reached for God when you needed Him most, and it felt like nobody was there. That kind of silence can break something inside you. I won't pretend it didn't hurt.",
+        "But did you know that the Bible is full of people saying exactly what you felt? Many of the Psalms are complaints: \"How long will you forget me? Why are you so far away?\" God kept those prayers in His book. He isn't offended by your honesty. He invited it.",
+        "And on the cross, Jesus Himself cried out: \"My God, my God, why have you forsaken me?\" He knows what God's silence feels like from the inside.",
+        "Silence isn't always absence. Sometimes we only see afterwards where He was carrying us. You don't have to come back with all the answers. You can come back with your questions, your anger, even your doubt. He can handle all of it."
+      ],
+      "signoff": "Still here, still listening",
+      "verse": {
+        "text": "My God, my God, why have you forsaken me?",
+        "ref": "Mark 15:34"
+      }
+    },
+    "honest-doubt": {
+      "title": "Faith isn't blind.",
+      "intro": "Doubting doesn't make you a bad person. Your questions deserve real answers, not slogans.",
+      "talkLabel": "Talk to someone who gets it",
+      "body": [
+        {
+          "h": "Doubt is in the Bible"
+        },
+        "Thomas refused to believe until he saw for himself, and Jesus didn't reject him. He showed up and said, \"Look at my hands.\" A father once said to Jesus, \"I believe; help my unbelief!\" and Jesus helped him. Faith and doubt have always walked side by side.",
+        {
+          "h": "Leaving a version vs. leaving Jesus"
+        },
+        "Many people who \"deconstruct\" are actually leaving a version of Christianity: fear-based, political, anti-question. It's worth asking: was that version really Jesus? Sometimes what falls apart needed to. What's left standing might be Him.",
+        {
+          "h": "Christianity invites investigation"
+        },
+        "Christianity rests on a historical claim: that Jesus rose from the dead. Paul wrote that if it didn't happen, the whole thing is worthless (1 Corinthians 15:14). That's not blind faith. It's a claim you can test.",
+        {
+          "h": "Thoughtful books for honest doubters"
+        },
+        "• The Reason for God by Timothy Keller\n• Mere Christianity by C. S. Lewis\n• The Case for Christ by Lee Strobel, a former atheist journalist"
+      ],
+      "verse": {
+        "text": "Immediately the father of the child cried out with tears, \"I believe. Help my unbelief!\"",
+        "ref": "Mark 9:24"
+      }
+    },
+    "resurrection": {
+      "title": "The 3 days that changed history",
+      "intro": "Everything rests on one claim. If Jesus didn't rise, Christianity falls apart. So what actually happened?",
+      "items": [
+        {
+          "time": "Friday, around 3 PM",
+          "title": "He really died",
+          "text": "Jesus was executed by Roman soldiers, professionals at killing. A spear was thrust into His side to make sure. Even skeptical historians agree His death by crucifixion is one of the most certain facts of ancient history.",
+          "ref": "John 19:33–34"
+        },
+        {
+          "time": "Friday evening",
+          "title": "A known tomb",
+          "text": "He was buried in the tomb of Joseph of Arimathea, a named member of the ruling council. Anyone in Jerusalem could check which tomb it was.",
+          "ref": "Mark 15:43–46"
+        },
+        {
+          "time": "Sunday morning",
+          "title": "The tomb is empty",
+          "text": "Women find the tomb empty. In that culture, women's testimony wasn't even accepted in court. If you were inventing a story, you would never make them the first witnesses. Even His enemies didn't deny the tomb was empty; they claimed the body was stolen.",
+          "ref": "Luke 24:1–3 · Matthew 28:11–15"
+        },
+        {
+          "time": "The next 40 days",
+          "title": "He is seen alive",
+          "text": "He appeared to Mary, to Peter, to the disciples, and to more than 500 people at once. Paul wrote that most of them were still alive. In other words: go and ask them.",
+          "ref": "1 Corinthians 15:5–6"
+        },
+        {
+          "time": "Within a few years",
+          "title": "Too early for a legend",
+          "text": "Paul passes on a short creed about the death, burial and resurrection that many scholars date to within just a few years of the event. Legends take generations to grow. This was being said while the eyewitnesses were alive.",
+          "ref": "1 Corinthians 15:3–7"
+        },
+        {
+          "time": "What happened next",
+          "title": "Changed lives",
+          "text": "Terrified disciples became fearless. James, His skeptical brother, became a leader of the church. Paul, who hunted Christians, became one. Many of them were killed for saying they had seen Him alive. People may die for a lie they believe is true, but not for something they know is a lie.",
+          "ref": "Acts 4:18–20"
+        }
+      ],
+      "verse": {
+        "text": "Christ died for our sins according to the Scriptures, that he was buried, that he was raised on the third day according to the Scriptures.",
+        "ref": "1 Corinthians 15:3–4"
+      }
+    },
+    "unique": {
+      "title": "Aren't all religions the same?",
+      "intro": "Religions share good things: kindness, prayer, a longing for God. But on the most important question, they point in opposite directions.",
+      "left": {
+        "title": "Most religions say",
+        "points": [
+          "Humans must climb up to God",
+          "Do enough good and you might make it",
+          "The teacher shows you the way",
+          "You can never be sure you've done enough"
+        ]
+      },
+      "right": {
+        "title": "Jesus says",
+        "points": [
+          "God came down to us",
+          "It's a gift, not a wage you earn",
+          "\"I am the way\", He is the way",
+          "\"It is finished\": you can know you're accepted"
+        ]
+      },
+      "body": [
+        "All religions can't be true at the same time, because they contradict each other on the big questions: Who is God? What happens after death? How can we be made right?",
+        "Jesus never claimed to be one more path among many. He claimed to be God Himself, come to rescue us. Either that's true, or He was badly mistaken. But it can't be just \"the same as everything else.\""
+      ],
+      "verse": {
+        "text": "Jesus said to him, \"I am the way, the truth, and the life. No one comes to the Father, except through me.\"",
+        "ref": "John 14:6"
+      }
+    },
+    "why-need": {
+      "title": "Why would I need Him?",
+      "videoNeeded": "a short animated explanation of sin and grace (2–3 min)",
+      "body": [
+        "Most of us think we're pretty good people. Compared to others, maybe we are.",
+        "But try this: have you ever lied? Taken something that wasn't yours? Been jealous, cruel, selfish? Imagine every thought you had this year shown on a screen for everyone to see. We all have a gap between who we are and who we know we should be. The Bible calls that gap sin.",
+        "Now imagine a judge. You're guilty, and a fair judge can't just pretend you're not. But then the judge steps down from his seat, takes off his robe, and pays your fine himself.",
+        "That's what Jesus did. He didn't come to make good people better. He came to rescue people who can't fix themselves. That's why you'd need Him: not because you're worse than others, but because none of us can close that gap alone."
+      ],
+      "verse": {
+        "text": "For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord.",
+        "ref": "Romans 6:23"
+      }
+    },
+    "science": {
+      "title": "Hasn't science disproved God?",
+      "videoNeeded": "a scientist sharing why they believe in Jesus (2–4 min)",
+      "body": [
+        "It might surprise you who was behind some of science's biggest breakthroughs:",
+        "• Georges Lemaître, the physicist who first proposed what we now call the Big Bang theory, was a Catholic priest.\n• Francis Collins, who led the Human Genome Project, is a committed Christian.\n• Isaac Newton, Johannes Kepler and Gregor Mendel (the father of genetics) all believed in God.",
+        "Science is brilliant at answering \"how\" questions: How does the universe work? How did life develop? But it can't answer \"why\" questions: Why is there anything at all? Why does the universe follow rational laws? Why does my life matter?",
+        "Many scientists see no conflict. Kepler described his work as \"thinking God's thoughts after Him.\" Faith and science aren't enemies. They answer different questions about the same world."
+      ],
+      "verse": {
+        "text": "The heavens declare the glory of God. The expanse shows his handiwork.",
+        "ref": "Psalm 19:1"
+      }
+    },
+    "wars": {
+      "title": "Hasn't religion caused most wars?",
+      "intro": "That's a serious charge, and it deserves an honest answer. Tap each card.",
+      "items": [
+        {
+          "myth": "Religion causes most wars.",
+          "fact": "One widely cited reference work, the Encyclopedia of Wars, classifies fewer than 1 in 10 recorded wars as primarily religious. Most wars are about land, power, money and pride."
+        },
+        {
+          "myth": "Without religion, the world would be peaceful.",
+          "fact": "The 20th century's officially atheist regimes, like Stalin's Soviet Union, Mao's China and the Khmer Rouge, killed tens of millions of people. The problem runs deeper than religion. It's in the human heart."
+        },
+        {
+          "myth": "Jesus started a violent movement.",
+          "fact": "Jesus told Peter to put away his sword, and He taught His followers to love their enemies. For its first 300 years, Christianity spread with no army at all, while its followers were being persecuted."
+        },
+        {
+          "myth": "The Crusades prove Christianity is violent.",
+          "fact": "Terrible things have been done in Jesus' name, and honesty means admitting that. But those acts contradicted what He taught. Judge a teacher by his teaching, not by the people who disobeyed it."
+        }
+      ],
+      "verse": {
+        "text": "But I tell you, love your enemies, bless those who curse you, do good to those who hate you, and pray for those who mistreat you and persecute you.",
+        "ref": "Matthew 5:44"
+      }
+    },
+    "hypocrisy": {
+      "title": "You're right. We are hypocrites.",
+      "storyNeeded": "a former skeptic who was put off by Christians' hypocrisy but was won over by Jesus Himself",
+      "body": [
+        "Honestly? You're right. Every Christian falls short of what they say they believe. Some fall very short, and that hurts people.",
+        "But here's the thing: Christianity never claimed Christians are good people. It claims they're people who know they're not, and who need help. The church isn't a museum for saints. It's a hospital for the sick.",
+        "Jesus Himself saved His harshest words for religious hypocrites. He called them \"whitewashed tombs\": clean outside, dead inside. He'd agree with your criticism.",
+        "So don't judge Jesus by His worst followers. Judge Jesus by Jesus. Read one of the Gospels and meet Him directly. You might find He's nothing like the people who disappointed you."
+      ],
+      "verse": {
+        "text": "Those who are healthy have no need for a physician, but those who are sick do. I have not come to call the righteous, but sinners to repentance.",
+        "ref": "Luke 5:31–32"
+      }
+    },
+    "grace-vs-earning": {
+      "title": "Earning God's favor vs. receiving it",
+      "intro": "Many faiths teach that we must earn our way to God. Jesus taught something very different.",
+      "left": {
+        "title": "Earning it",
+        "points": [
+          "Good deeds are weighed against bad deeds",
+          "You never know if you've done enough",
+          "Acceptance is a wage you work for",
+          "Pride when you do well, fear when you fail"
+        ]
+      },
+      "right": {
+        "title": "Grace",
+        "points": [
+          "Jesus paid the whole debt Himself",
+          "You can know you are accepted",
+          "Acceptance is a gift you receive",
+          "Good deeds flow from gratitude, not fear"
+        ]
+      },
+      "body": [
+        "Imagine you owe a debt so large you could never repay it, even working every day for the rest of your life. Then someone pays it in full and hands you the receipt.",
+        "That's grace. It doesn't make good works unimportant. It changes why we do them. We don't obey God to be loved. We obey because we already are."
+      ],
+      "verse": {
+        "text": "For by grace you have been saved through faith, and that not of yourselves; it is the gift of God, not of works, that no one would boast.",
+        "ref": "Ephesians 2:8–9"
+      }
+    },
+    "jesus-claims": {
+      "title": "What did Jesus say about Himself?",
+      "intro": "We honor that your faith respects Jesus as a great prophet. Here are His own words. Read them and decide what they mean.",
+      "cards": [
+        {
+          "title": "Older than Abraham",
+          "quote": "\"Most certainly, I tell you, before Abraham came into existence, I AM.\"",
+          "text": "\"I AM\" is the name God gave Himself to Moses. His listeners understood the claim and picked up stones to kill Him.",
+          "ref": "John 8:58–59"
+        },
+        {
+          "title": "He forgave sins",
+          "quote": "\"Son, your sins are forgiven you.\"",
+          "text": "The religious teachers immediately objected: \"Who can forgive sins but God alone?\" Jesus didn't correct them. He healed the man to prove His authority.",
+          "ref": "Mark 2:5–12"
+        },
+        {
+          "title": "One with the Father",
+          "quote": "\"I and the Father are one.\"",
+          "text": "His opponents said: \"You, being a man, make yourself God.\" That was exactly what they heard Him claim.",
+          "ref": "John 10:30–33"
+        },
+        {
+          "title": "Under oath at His trial",
+          "quote": "\"Are you the Christ, the Son of the Blessed?\" Jesus said, \"I am.\"",
+          "text": "This answer is what got Him condemned for blasphemy. He could have saved His life by denying it.",
+          "ref": "Mark 14:61–64"
+        },
+        {
+          "title": "He accepted worship",
+          "quote": "Thomas said, \"My Lord and my God!\"",
+          "text": "A true prophet always refuses worship and points to God. Jesus accepted it and blessed those who believe.",
+          "ref": "John 20:28–29"
+        },
+        {
+          "title": "So what do we do with this?",
+          "text": "Prophets point away from themselves to God. Jesus pointed to Himself. A true prophet can't be wrong about something this big. So either He wasn't a true prophet, or He is far more than a prophet. Read His words for yourself and ask God to show you."
+        }
+      ],
+      "verse": {
+        "text": "Jesus said to them, \"Most certainly, I tell you, before Abraham came into existence, I AM.\"",
+        "ref": "John 8:58"
+      }
+    },
+    "savior-vs-guide": {
+      "title": "A guide or a Savior?",
+      "intro": "Your spiritual hunger is real and good. But there's a big difference between someone who shows the way and someone who comes to get you.",
+      "left": {
+        "title": "A spiritual guide",
+        "points": [
+          "Points you toward the light",
+          "You do the climbing",
+          "The answer is inside you",
+          "In the end, you save yourself"
+        ]
+      },
+      "right": {
+        "title": "Jesus as Savior",
+        "points": [
+          "\"I am the light of the world\"",
+          "He comes down to carry you",
+          "The answer comes from outside you",
+          "He rescues what you can't fix"
+        ]
+      },
+      "body": [
+        "Imagine you're drowning. A guide stands on the shore and shouts good swimming advice. A savior jumps into the water.",
+        "Jesus didn't say \"find the divine within you.\" He said \"come to me.\" He didn't offer techniques to reach God. He claimed to be God reaching us. That's either the most arrogant thing ever said, or the best news in the world."
+      ],
+      "verse": {
+        "text": "For the Son of Man came to seek and to save that which was lost.",
+        "ref": "Luke 19:10"
+      }
+    },
+    "one-way": {
+      "title": "Don't all paths lead to the same place?",
+      "intro": "It's a beautiful idea, and it comes from a generous heart. Let's gently think it through.",
+      "body": [
+        {
+          "h": "The elephant story"
+        },
+        "There's a famous story: blind men touch an elephant. One feels the trunk and says \"a snake!\" Another feels a leg: \"a tree!\" The point: each religion only touches part of the truth.",
+        "But notice: the story only works because someone can see the whole elephant. Whoever tells it is claiming to see more than everyone else.",
+        {
+          "h": "The paths disagree"
+        },
+        "Paths lead to different places. One says there's one God, another many gods, another no personal God at all. One says we live once, another that we're reborn. They can't all be right about the same mountain.",
+        {
+          "h": "Jesus claimed to be the one who sees"
+        },
+        "Jesus didn't claim to touch part of the elephant. He claimed to be the one who came from God and can show us the whole picture. That claim deserves to be tested, not dismissed.",
+        {
+          "h": "A simple experiment"
+        },
+        "If you're a genuine seeker, try praying honestly: \"Jesus, if You are who You said You are, show me.\" Then read the Gospel of John and see what happens."
+      ],
+      "verse": {
+        "text": "Ask, and it will be given you. Seek, and you will find. Knock, and it will be opened for you.",
+        "ref": "Matthew 7:7"
+      }
+    },
+    "suffering": {
+      "title": "Why is there so much suffering?",
+      "storyNeeded": "a person who went through deep suffering and found God present in the middle of it",
+      "talkLabel": "Talk to someone who gets it",
+      "body": [
+        "There's no neat answer that makes pain disappear, and anyone who offers one hasn't suffered much. But here are three things Christians hold on to:",
+        {
+          "h": "1. God isn't distant from pain"
+        },
+        "In Jesus, God didn't explain suffering from a safe distance. He entered it: He was betrayed, beaten and killed. Whatever you're going through, He's been there.",
+        {
+          "h": "2. Much suffering comes from freedom misused"
+        },
+        "A world with real love requires real freedom, and freedom can be used to hurt. Much of the world's pain comes from human choices, not from God's design.",
+        {
+          "h": "3. The story isn't finished"
+        },
+        "Christianity promises that suffering won't have the last word. One day God will wipe away every tear. Not ignore them. Wipe them away.",
+        "And here's something to think about: if there's no God, suffering is just meaningless. Our deep sense that \"this is wrong\" actually points to a standard of how things should be."
+      ],
+      "verse": {
+        "text": "He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more.",
+        "ref": "Revelation 21:4"
+      }
+    },
+    "bible-trust": {
+      "title": "Can I trust the Bible?",
+      "intro": "You've probably heard some of these. Tap each card to see what the evidence says.",
+      "items": [
+        {
+          "myth": "The Bible was changed over the centuries, like a game of telephone.",
+          "fact": "We have over 5,000 ancient Greek manuscripts of the New Testament, far more than any other ancient book. When the Dead Sea Scrolls were found in 1947, the Isaiah scroll was about 1,000 years older than the oldest copy known before, and essentially the same text."
+        },
+        {
+          "myth": "It was written centuries after Jesus.",
+          "fact": "Paul's letters were written within about 20–30 years of Jesus' death. Most scholars date the Gospels to within the lifetime of people who knew Him."
+        },
+        {
+          "myth": "The Gospels contradict each other.",
+          "fact": "They differ in some details, just as four honest witnesses describe the same event differently. Historians see that as a sign of independent testimony, not invention. The core story is the same in all four."
+        },
+        {
+          "myth": "A council picked the books it liked at Nicaea.",
+          "fact": "The Council of Nicaea (AD 325) discussed who Jesus is, not which books belong in the Bible. Around AD 180, Irenaeus was already defending the same four Gospels we have today."
+        }
+      ],
+      "verse": {
+        "text": "For we didn't follow cunningly devised fables, when we made known to you the power and coming of our Lord Jesus Christ, but we were eyewitnesses of his majesty.",
+        "ref": "2 Peter 1:16"
+      }
+    },
+    "after-death": {
+      "title": "What happens when I die?",
+      "lines": [
+        "Everyone wonders about it, even if we rarely say it out loud.",
+        "Breathe in… and out.",
+        "Jesus didn't just teach about death. He walked out of it.",
+        "Standing at His friend's grave, He said: \"I am the resurrection and the life.\"",
+        "For those who trust Him, death isn't a wall. It's a door.",
+        "And the way through it isn't earned. It's given, freely, to anyone who asks."
+      ],
+      "prayer": [
+        "Jesus, I don't have every answer,",
+        "but I want to know You.",
+        "Forgive me for where I've gone wrong.",
+        "I trust You with my life, and with my death. Amen."
+      ],
+      "verse": {
+        "text": "Jesus said to her, \"I am the resurrection and the life. He who believes in me will still live, even if he dies.\"",
+        "ref": "John 11:25"
+      }
+    },
+    "jesus-60": {
+      "title": "Jesus in 60 seconds",
+      "videoNeeded": "a 60-second animated overview of Jesus' life",
+      "body": [
+        "• Born about 2,000 years ago in Bethlehem, a small town in what is now Israel and Palestine.\n• Grew up in Nazareth and worked as a carpenter.\n• At around 30, He began teaching. He healed the sick, welcomed outcasts, and taught people to love even their enemies.\n• He claimed something no ordinary teacher claimed: to be the Son of God, able to forgive sins.\n• The religious leaders saw Him as a threat, and the Romans crucified Him.\n• Three days later, His followers said they saw Him alive again, and they never stopped saying it, even when it cost them their lives.",
+        "Today, more than 2 billion people, nearly a third of the world, follow Him. History is literally dated around His birth.",
+        "The real question isn't just who He was. It's who He is."
+      ],
+      "verse": {
+        "text": "For the Son of Man also came not to be served, but to serve, and to give his life as a ransom for many.",
+        "ref": "Mark 10:45"
+      }
+    },
+    "gods-love": {
+      "title": "Why Jesus matters to you",
+      "body": [
+        "Dear friend,",
+        "You weren't an accident. The God who made the stars also made you, on purpose, with love.",
+        "But something is broken between us and God. You can feel it: the emptiness, the guilt, the sense that life should be more than this. We went our own way, and we can't find the way back by ourselves.",
+        "So God came to find us. That's who Jesus is: God's love with a face. He lived the life we couldn't live, and He died the death we deserved, so we could be forgiven and brought home.",
+        "This isn't about religion or rules. It's about a relationship. You don't have to earn it. You just have to receive it.",
+        "That's why He matters to you. Because you matter to Him."
+      ],
+      "signoff": "With love",
+      "verse": {
+        "text": "For God so loved the world, that he gave his one and only Son, that whoever believes in him should not perish, but have eternal life.",
+        "ref": "John 3:16"
+      }
+    },
+    "historical-jesus": {
+      "title": "Was Jesus even a real person?",
+      "intro": "Great question. Here's what historians, including non-Christian ones, actually say. Tap each card.",
+      "items": [
+        {
+          "myth": "There's no evidence for Jesus outside the Bible.",
+          "fact": "The Roman historian Tacitus (around AD 116) wrote that \"Christus\" was executed under Pontius Pilate. The Jewish historian Josephus mentions Jesus twice, including \"the brother of Jesus, who was called Christ, whose name was James.\""
+        },
+        {
+          "myth": "Most scholars doubt He existed.",
+          "fact": "Nearly all historians, whether Christian, Jewish or atheist, agree Jesus existed and was crucified under Pilate. The agnostic scholar Bart Ehrman even wrote a book defending it: Did Jesus Exist?"
+        },
+        {
+          "myth": "Jesus is just a copy of older gods like Horus.",
+          "fact": "These claims became popular through modern books and internet videos, but the supposed parallels mostly fall apart when you read the actual ancient sources. Mainstream historians reject them."
+        },
+        {
+          "myth": "The stories about Him grew over centuries.",
+          "fact": "The earliest Christian writings come within decades of His death, while eyewitnesses and hostile witnesses were still alive. Around AD 112, the Roman governor Pliny wrote that Christians sang hymns \"to Christ as to a god.\""
+        }
+      ],
+      "verse": {
+        "text": "That you might know the certainty concerning the things in which you were instructed.",
+        "ref": "Luke 1:4"
+      }
+    },
+    "jesus-words": {
+      "title": "What did Jesus actually teach?",
+      "intro": "Forget the movies for a second. Here's what He actually said. Swipe through.",
+      "cards": [
+        {
+          "title": "Love your enemies",
+          "quote": "\"Love your enemies, bless those who curse you, do good to those who hate you.\"",
+          "text": "Not just your friends. Your enemies. Nobody had taught it like this before.",
+          "ref": "Matthew 5:44"
+        },
+        {
+          "title": "The golden rule",
+          "quote": "\"Whatever you desire for men to do to you, you shall also do to them.\"",
+          "ref": "Matthew 7:12"
+        },
+        {
+          "title": "Rest for the tired",
+          "quote": "\"Come to me, all you who labor and are heavily burdened, and I will give you rest.\"",
+          "ref": "Matthew 11:28"
+        },
+        {
+          "title": "Life to the full",
+          "quote": "\"I came that they may have life, and may have it abundantly.\"",
+          "text": "Jesus didn't come to make life smaller. He came to make it full.",
+          "ref": "John 10:10"
+        },
+        {
+          "title": "What really matters",
+          "quote": "\"For what does it profit a man, to gain the whole world, and forfeit his life?\"",
+          "ref": "Mark 8:36"
+        },
+        {
+          "title": "Mercy before judgment",
+          "quote": "\"Neither do I condemn you. Go your way. From now on, sin no more.\"",
+          "text": "He said this to a woman everyone else wanted to stone.",
+          "ref": "John 8:11"
+        },
+        {
+          "title": "Want to hear more?",
+          "text": "Read the Gospel of Mark. It's the shortest account of Jesus' life, about 90 minutes from start to finish. Read it like you would any book, and see what you think of Him."
+        }
+      ],
+      "verse": {
+        "text": "Simon Peter answered him, \"Lord, to whom would we go? You have the words of eternal life.\"",
+        "ref": "John 6:68"
+      }
+    },
+    "grace-not-rules": {
+      "title": "Jesus vs. religion",
+      "intro": "If Christianity looks like a long list of rules, you might be surprised by Jesus.",
+      "left": {
+        "title": "Religion says",
+        "points": [
+          "Obey, and then God will accept you",
+          "Rules are a ladder to climb",
+          "Keep the outsiders out",
+          "Driven by fear and guilt"
+        ]
+      },
+      "right": {
+        "title": "Jesus says",
+        "points": [
+          "You're accepted, so now you can obey",
+          "Love is a gift that changes you",
+          "He ate with the outsiders",
+          "\"My yoke is easy, my burden is light\""
+        ]
+      },
+      "body": [
+        "Jesus' sharpest words were for rule-keepers who loaded heavy burdens on other people. When He was asked for the greatest commandment, He summed it all up in two: love God with everything you are, and love your neighbor as yourself.",
+        "Following Jesus isn't about a checklist. It's about being loved first, and then learning to love back."
+      ],
+      "verse": {
+        "text": "For my yoke is easy, and my burden is light.",
+        "ref": "Matthew 11:30"
+      }
+    }
+  }
 }

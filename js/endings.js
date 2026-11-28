@@ -113,7 +113,6 @@ window.Endings = (() => {
     reflection(el, t, d) {
       const lines = [...(d.lines || []).map((s) => ({ s })), ...(d.prayer || []).map((s) => ({ s, prayer: true }))];
       const box = el("div", { class: "refl-lines", "aria-live": "polite" });
-      const rest = el("div", { hidden: true });
       let i = 0;
       const btn = el("button", { class: "refl-next" }, t("ui.continue"));
       const step = () => {
@@ -122,12 +121,16 @@ window.Endings = (() => {
           if (L.prayer && !box.querySelector(".prayer")) box.append(el("p", { class: "e-kicker", style: "text-align:center" }, t("ui.prayerLabel")));
           box.append(el("p", { class: "refl-line" + (L.prayer ? " prayer" : "") }, L.s));
         }
-        if (i >= lines.length) { btn.remove(); rest.hidden = false; }
+        if (i >= lines.length) {
+          btn.remove();
+          const screen = box.closest(".screen");
+          if (screen) screen.classList.add("done");
+        }
         else btn.textContent = lines[i].prayer && !lines[i - 1].prayer ? t("ui.prayWithMe") : t("ui.continue");
       };
       btn.addEventListener("click", step);
-      step();
-      return el("div", {}, el("div", { class: "breath", "aria-hidden": "true" }), box, btn, rest);
+      requestAnimationFrame(step);
+      return el("div", {}, el("div", { class: "breath", "aria-hidden": "true" }), box, btn);
     },
   };
 
@@ -187,7 +190,8 @@ window.Endings = (() => {
       },
     }, el("span", { class: "ico", "aria-hidden": "true" }, "📤"), el("span", {}, t("ui.share"), el("small", {}, t("ui.shareSub"))));
 
-    return el("div", { class: "e-footer" }, verse, el("div", { class: "actions" }, talk, another, share));
+    return el("div", { class: "e-footer" }, verse, el("div", { class: "actions" }, talk, another, share),
+      verse ? el("p", { class: "source-note" }, t("ui.verseSource")) : null);
   }
 
   function toast(el, msg) {
